@@ -17,7 +17,7 @@ const Hero = () => {
 
       {/* Content */}
       <div className="relative z-10 max-w-2xl px-4">
-        <h1 className="text-4xl md:text-6xl font-bold mb-5">
+        <h1 className="text-4xl md:text-6xl font-bold mb-3">
           Find Your Dream Home
         </h1>
         <p className="text-lg md:text-xl mb-8">
