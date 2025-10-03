@@ -28,47 +28,60 @@ export default function Contact() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-50">
+    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-blue-100 p-6">
       <form
         ref={form}
         onSubmit={sendEmail}
-        className="bg-white shadow-lg rounded-lg p-10 w-full max-w-md"
+        className="bg-white shadow-2xl rounded-xl p-8 sm:p-10 w-full max-w-lg transition-transform transform hover:scale-105"
       >
-        <h2 className="text-2xl font-bold mb-6 text-blue-700">Contact Us</h2>
+        <h2 className="text-3xl font-extrabold mb-6 text-blue-700 text-center">
+          Contact Us
+        </h2>
 
-        <label className="block mb-2 font-medium">Your Name</label>
-        <input
-          type="text"
-          name="user_name"
-          required
-          className="w-full mb-4 px-3 py-2 border rounded"
-        />
+        <div className="mb-4">
+          <label className="block mb-2 font-semibold text-gray-700">Your Name</label>
+          <input
+            type="text"
+            name="user_name"
+            required
+            placeholder="John Doe"
+            className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+          />
+        </div>
 
-        <label className="block mb-2 font-medium">Your Email</label>
-        <input
-          type="email"
-          name="user_email"
-          required
-          className="w-full mb-4 px-3 py-2 border rounded"
-        />
+        <div className="mb-4">
+          <label className="block mb-2 font-semibold text-gray-700">Your Email</label>
+          <input
+            type="email"
+            name="user_email"
+            required
+            placeholder="john@example.com"
+            className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+          />
+        </div>
 
-        <label className="block mb-2 font-medium">Message</label>
-        <textarea
-          name="message"
-          required
-          className="w-full mb-4 px-3 py-2 border rounded"
-          rows="5"
-        ></textarea>
+        <div className="mb-4">
+          <label className="block mb-2 font-semibold text-gray-700">Message</label>
+          <textarea
+            name="message"
+            required
+            placeholder="Write your message..."
+            className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition resize-none"
+            rows="5"
+          ></textarea>
+        </div>
 
         <button
           type="submit"
-          className="w-full bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
+          className="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition"
         >
           Send Message
         </button>
 
         {messageSent && (
-          <p className="text-green-600 mt-4">Message sent successfully!</p>
+          <p className="text-green-600 font-medium mt-4 text-center">
+            ✅ Message sent successfully!
+          </p>
         )}
       </form>
     </div>
